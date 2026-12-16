@@ -1,7 +1,7 @@
 # settlement-router
 
 Resolves payout destinations by name, keeping raw addresses out of the
-relayer. Addresses live in the ops-handbook; this package maps a destination
+relayer. Addresses live in the sledged-ops-handbook; this package maps a destination
 name to its wallet and lets the relayer resolve it at runtime.
 
 ## Install
